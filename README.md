@@ -1,3 +1,10 @@
 # todo_list
 
-A new Flutter project.
+For Technical Test Purpose  
+
+⚠️ **Notes**:  
+- ✅ Work on **Android only**  
+- 🛠️ Jangan lupa jalankan:  
+
+```bash
+flutter pub get
